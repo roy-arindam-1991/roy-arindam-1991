@@ -38,14 +38,6 @@ I work on two interconnected problems. The first is taphonomic: what happens to 
 
 ---
 
-### Machine Learning for Palaeocolour Reconstruction
-
-- **[SimCLR-v1-50k-automated-pipeline](https://github.com/roy-arindam-1991/Simclr-v1-50k-automated-pipeline)**: Representation learning framework for morphological classification tasks in fossil material. Automated training, checkpointing, and linear evaluation pipeline enabling reproducible benchmarking of label-efficient visual learning on palaeontological image data.
-
-- **[MoCo-v2-50k-automated-pipeline](https://github.com/roy-arindam-1991/MoCo-v2-50k-automated-pipeline)**: Memory-efficient contrastive learning pipeline enabling large-batch-equivalent training without proportional GPU memory scaling — critical for high-resolution fossil CT image datasets where batch size is hardware-constrained.
-
----
-
 ## Selected Publications
 
 ### Journal Articles
